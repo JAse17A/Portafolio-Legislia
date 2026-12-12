@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta
     name="description"
-    content="Portafolio"
+    content="Portafolio Académico de Legislación Educativa (FIP04P0CE4.1) — Universidad Central del Ecuador, Facultad de Filosofía, Letras y Ciencias de la Educación."
   />
-  <title>Portafolio Académico | Desarrollo Web</title>
+  <title>Portafolio Académico — Legislación Educativa | UCE</title>
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
@@ -20,8 +20,8 @@
   <header class="site-header" id="top">
     <nav class="navbar container" aria-label="Navegación principal">
       <a href="#portada" class="brand" aria-label="Inicio del Portafolio Académico">
-        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
-        <span class="brand-text">Portafolio<span class="brand-accent">Académico</span></span>
+        <span class="brand-mark" aria-hidden="true">§</span>
+        <span class="brand-text">Legislación<span class="brand-accent">Educativa</span></span>
       </a>
 
       <!-- Controles móviles: cambio de tema + botón hamburguesa -->
@@ -52,9 +52,10 @@
         </button>
       </div>
 
-      <!-- Enlaces a las 8 secciones requeridas -->
+      <!-- Enlaces a las secciones del portafolio -->
       <ul class="nav-menu" id="nav-menu">
         <li><a href="#portada" class="nav-link active">Portada</a></li>
+        <li><a href="#horario" class="nav-link">Horario</a></li>
         <li><a href="#datos-informativos" class="nav-link">Datos</a></li>
         <li><a href="#silabo" class="nav-link">Sílabo</a></li>
         <li><a href="#apuntes" class="nav-link">Apuntes</a></li>
@@ -73,100 +74,159 @@
     <section id="portada" class="section hero" aria-labelledby="hero-title">
       <div class="container hero-grid">
         <div class="hero-content">
-          <span class="badge">Período Académico 2026 - 2027</span>
-          <h1 id="hero-title" class="hero-title">
-            Portafolio Académico de <span class="text-gradient">Desarrollo Web</span>
-          </h1>
-          <p class="hero-subtitle">
-            <strong>Asignatura:</strong> Legislación &middot;
-            <strong>Carrera:</strong> Pedagogia de las ciencias experimentales Informatica / 4.º Semestre &middot;
-            <strong>Semestre:</strong> 4.º Semestre
+          <span class="badge badge-gold">FIP04P0CE4.1 &mdash; Cuarto Semestre | Período 2026-2026</span>
+          <p class="hero-institution">Universidad Central del Ecuador</p>
+          <p class="hero-faculty">Facultad de Filosofía, Letras y Ciencias de la Educación</p>
+          <p class="hero-career">Carrera de Pedagogía de las Ciencias Experimentales Informática</p>
 
-          </p>
+          <h1 id="hero-title" class="hero-title">
+            Portafolio Académico: <span class="text-gradient">Legislación Educativa</span>
+          </h1>
+
           <p class="hero-description">
-            Espacio centralizado para documentar apuntes técnicos, prácticas de laboratorio,
-            avances del sílabo, evaluaciones y recursos de aprendizaje continuo.
+            Compendio jurídico-académico orientado al análisis normativo del Sistema Nacional de Educación,
+            los principios constitucionales, la LOEI, su Reglamento General y el Código de la Niñez y la Adolescencia.
           </p>
+
           <div class="hero-actions">
-            <a href="#silabo" class="btn btn-primary">Explorar Contenidos</a>
-            <a href="#datos-informativos" class="btn btn-secondary">Ver Datos del Estudiante</a>
+            <a href="#horario" class="btn btn-primary">Ver Horario de Clases</a>
+            <a href="#silabo" class="btn btn-secondary">Explorar Sílabo</a>
+            <a href="#apuntes" class="btn btn-outline">Ir a Apuntes</a>
           </div>
         </div>
 
-        <aside class="hero-card" aria-label="Resumen de estructura del portafolio">
-          <div class="hero-card-header">
-            <span class="dot dot-red" aria-hidden="true"></span>
-            <span class="dot dot-amber" aria-hidden="true"></span>
-            <span class="dot dot-green" aria-hidden="true"></span>
-            <span class="hero-card-title">portafolio.config.json</span>
+        <aside class="hero-seal-card" aria-label="Sello institucional de la Universidad Central del Ecuador">
+          <div class="hero-seal-frame">
+            <img
+              src="sello_400.png"
+              alt="Sello oficial de la Universidad Central del Ecuador"
+              class="hero-seal-img"
+            />
           </div>
-          <pre class="hero-code"><code>{
-  "arquitectura": "HTML5 + CSS3 + JS ES6+",
-  "estructura": "Modular por secciones",
-  "temas": ["Claro", "Oscuro"],
-  "estado": "Listo para escalar"
-}</code></pre>
+          <div class="hero-seal-caption">
+            <span class="seal-code">FIP04P0CE4.1</span>
+            <p class="seal-meta">Cuarto Semestre &middot; Período 2026-2026</p>
+          </div>
         </aside>
       </div>
     </section>
 
     <!-- ===================================================================
-         2. DATOS INFORMATIVOS (#datos-informativos)
+         2. HORARIO DE CLASES (#horario)
          =================================================================== -->
-    <section id="datos-informativos" class="section section-alt" aria-labelledby="datos-title">
+    <section id="horario" class="section section-alt" aria-labelledby="horario-title">
       <div class="container">
         <header class="section-header">
-          <span class="section-eyebrow">Información General</span>
+          <span class="section-eyebrow">Registro Académico</span>
+          <h2 id="horario-title" class="section-title">Registro de Matrícula y Horario de Clases</h2>
+          <p class="section-lead">
+            Documento oficial de matrícula y distribución horaria correspondiente al período 2026-2026.
+          </p>
+        </header>
+
+        <article class="schedule-card">
+          <div class="schedule-toolbar">
+            <div class="schedule-doc-info">
+              <span class="badge">Documento PDF Oficial</span>
+              <h3 class="schedule-doc-title">REGISTRO DE MATRÍCULA.pdf</h3>
+            </div>
+            <div class="schedule-actions">
+              <a
+                href="REGISTRO%20DE%20MATR%C3%8DCULA.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm"
+              >
+                Abrir en pestaña nueva
+              </a>
+              <a
+                href="REGISTRO%20DE%20MATR%C3%8DCULA.pdf"
+                download="REGISTRO DE MATRÍCULA.pdf"
+                class="btn btn-primary btn-sm"
+              >
+                Descargar PDF
+              </a>
+            </div>
+          </div>
+
+          <div class="pdf-embed-wrapper">
+            <iframe
+              src="REGISTRO%20DE%20MATR%C3%8DCULA.pdf#view=FitH"
+              title="Visor del Registro de Matrícula y Horario de Clases"
+              class="pdf-frame"
+              loading="lazy"
+            ></iframe>
+          </div>
+
+          <p class="pdf-fallback-note">
+            Si tu navegador no muestra el documento incrustado, puedes
+            <a href="REGISTRO%20DE%20MATR%C3%8DCULA.pdf" target="_blank" rel="noopener noreferrer">abrirlo en una nueva pestaña</a>
+            o <a href="REGISTRO%20DE%20MATR%C3%8DCULA.pdf" download="REGISTRO DE MATRÍCULA.pdf">descargarlo directamente</a>.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. DATOS INFORMATIVOS (#datos-informativos)
+         =================================================================== -->
+    <section id="datos-informativos" class="section" aria-labelledby="datos-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Ficha Institucional</span>
           <h2 id="datos-title" class="section-title">Datos Informativos</h2>
           <p class="section-lead">
-            Ficha académica del estudiante, institución y contexto de la asignatura.
+            Información oficial del estudiante, la cátedra y la docencia en la Universidad Central del Ecuador.
           </p>
         </header>
 
         <article class="profile-card">
           <div class="profile-aside">
-            <div class="avatar-placeholder" aria-hidden="true">ES</div>
-            <h3 class="profile-name">[Nombre Completo del Estudiante]</h3>
-            <p class="profile-role">Estudiante de Pregrado</p>
+            <div class="avatar-placeholder" aria-hidden="true">JS</div>
+            <h3 class="profile-name">Jaime Sebastián</h3>
+            <p class="profile-role">Estudiante &middot; Cuarto Semestre</p>
             <div class="profile-links">
-              <a
-                href="https://github.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn btn-outline btn-sm"
-              >
-                GitHub
-              </a>
-              <a href="mailto:estudiante@universidad.edu" class="btn btn-outline btn-sm">
-                Correo
+              <a href="mailto:cxpinos@uce.edu.ec" class="btn btn-outline btn-sm">
+                Contactar Docente
               </a>
             </div>
           </div>
 
           <dl class="info-grid">
             <div class="info-item">
-              <dt>Institución / Universidad</dt>
-              <dd>[Nombre de la Universidad]</dd>
+              <dt>Estudiante</dt>
+              <dd>Jaime Sebastián</dd>
             </div>
             <div class="info-item">
-              <dt>Facultad / Carrera</dt>
-              <dd>[Facultad de Ingeniería / Carrera]</dd>
+              <dt>Institución</dt>
+              <dd>Universidad Central del Ecuador (UCE)</dd>
+            </div>
+            <div class="info-item">
+              <dt>Facultad</dt>
+              <dd>Facultad de Filosofía, Letras y Ciencias de la Educación</dd>
+            </div>
+            <div class="info-item">
+              <dt>Carrera</dt>
+              <dd>Pedagogía de las Ciencias Experimentales Informática</dd>
             </div>
             <div class="info-item">
               <dt>Asignatura</dt>
-              <dd>[Nombre de la Asignatura]</dd>
+              <dd>Legislación Educativa (Código: FIP04P0CE4.1)</dd>
+            </div>
+            <div class="info-item">
+              <dt>Semestre / Período</dt>
+              <dd>Cuarto Semestre | 2026-2026</dd>
+            </div>
+            <div class="info-item">
+              <dt>Modalidad</dt>
+              <dd>Presencial (64 horas totales)</dd>
             </div>
             <div class="info-item">
               <dt>Docente</dt>
-              <dd>[Título y Nombre del Docente]</dd>
-            </div>
-            <div class="info-item">
-              <dt>Período Académico</dt>
-              <dd>[Ej. Abril 2026 - Agosto 2026]</dd>
-            </div>
-            <div class="info-item">
-              <dt>Paralelo / Modalidad</dt>
-              <dd>[Ej. Paralelo A &middot; Presencial]</dd>
+              <dd>
+                Dra. Ximena Pinos
+                <span class="info-subtext">(<a href="mailto:cxpinos@uce.edu.ec">cxpinos@uce.edu.ec</a>)</span>
+              </dd>
             </div>
           </dl>
         </article>
@@ -174,15 +234,15 @@
     </section>
 
     <!-- ===================================================================
-         3. CONTENIDOS DEL SÍLABO (#silabo)
+         4. CONTENIDOS DEL SÍLABO (#silabo)
          =================================================================== -->
-    <section id="silabo" class="section" aria-labelledby="silabo-title">
+    <section id="silabo" class="section section-alt" aria-labelledby="silabo-title">
       <div class="container">
         <header class="section-header">
-          <span class="section-eyebrow">Plan de Estudios</span>
+          <span class="section-eyebrow">Plan de Estudios Oficial</span>
           <h2 id="silabo-title" class="section-title">Contenidos del Sílabo</h2>
           <p class="section-lead">
-            Unidades temáticas de la materia organizadas en módulos desplegables.
+            Unidades didácticas de Legislación Educativa organizadas en módulos interactivos.
           </p>
         </header>
 
@@ -199,7 +259,7 @@
               >
                 <span class="accordion-title-group">
                   <span class="unit-badge">Unidad 1</span>
-                  <span>Fundamentos de la Web y HTML5 Semántico</span>
+                  <span>Principios Constitucionales de la Educación</span>
                 </span>
                 <span class="accordion-icon" aria-hidden="true"></span>
               </button>
@@ -211,11 +271,12 @@
               aria-labelledby="unidad-1-btn"
             >
               <div class="accordion-body">
-                <ul class="topic-list">
-                  <li>Arquitectura cliente-servidor y protocolo HTTP/HTTPS.</li>
-                  <li>Estructura semántica de documentos HTML5 y accesibilidad (ARIA).</li>
-                  <li>Formularios nativos, validación y metadatos SEO.</li>
-                </ul>
+                <ol class="topic-list topic-list-numbered">
+                  <li>Nociones legales introductorias</li>
+                  <li>Finalidades del Sistema Nacional de Educación</li>
+                  <li>Responsabilidades del Estado en educación</li>
+                  <li>Debido proceso</li>
+                </ol>
               </div>
             </div>
           </article>
@@ -232,7 +293,7 @@
               >
                 <span class="accordion-title-group">
                   <span class="unit-badge">Unidad 2</span>
-                  <span>CSS3 Moderno, Layout y Diseño Responsivo</span>
+                  <span>Ley Orgánica de Educación Intercultural (LOEI)</span>
                 </span>
                 <span class="accordion-icon" aria-hidden="true"></span>
               </button>
@@ -245,11 +306,12 @@
               hidden
             >
               <div class="accordion-body">
-                <ul class="topic-list">
-                  <li>Modelo de caja, especificidad y variables CSS (Custom Properties).</li>
-                  <li>Maquetación con Flexbox y CSS Grid Layout.</li>
-                  <li>Media queries, enfoque Mobile-First y sistemas de temas (Claro/Oscuro).</li>
-                </ul>
+                <ol class="topic-list topic-list-numbered">
+                  <li>El Sistema Nacional de Educación y evaluación educativa</li>
+                  <li>Estructura, niveles e instituciones del Sistema Nacional de Educación</li>
+                  <li>El régimen escolar y evaluación de los aprendizajes</li>
+                  <li>La carrera educativa; regulación, control, infracciones y sanciones en el ámbito educativo</li>
+                </ol>
               </div>
             </div>
           </article>
@@ -266,7 +328,7 @@
               >
                 <span class="accordion-title-group">
                   <span class="unit-badge">Unidad 3</span>
-                  <span>JavaScript ES6+ y Manipulación del DOM</span>
+                  <span>Reglamento General a la Ley Orgánica de Educación Intercultural</span>
                 </span>
                 <span class="accordion-icon" aria-hidden="true"></span>
               </button>
@@ -279,11 +341,12 @@
               hidden
             >
               <div class="accordion-body">
-                <ul class="topic-list">
-                  <li>Sintaxis moderna ES6+: módulos, desestructuración y funciones flecha.</li>
-                  <li>Eventos del DOM, delegación y actualización dinámica de la interfaz.</li>
-                  <li>Persistencia local con Web Storage (<code>localStorage</code>) y consumo de APIs.</li>
-                </ul>
+                <ol class="topic-list topic-list-numbered">
+                  <li>El Sistema Nacional de Educación y evaluación educativa</li>
+                  <li>Estructura, niveles e instituciones del Sistema Nacional de Educación</li>
+                  <li>El régimen escolar y evaluación de los aprendizajes</li>
+                  <li>La carrera educativa; regulación, control, infracciones y sanciones en el ámbito educativo</li>
+                </ol>
               </div>
             </div>
           </article>
@@ -300,7 +363,7 @@
               >
                 <span class="accordion-title-group">
                   <span class="unit-badge">Unidad 4</span>
-                  <span>Arquitectura Frontend, Despliegue y Calidad</span>
+                  <span>Código de la Niñez y la Adolescencia</span>
                 </span>
                 <span class="accordion-icon" aria-hidden="true"></span>
               </button>
@@ -313,11 +376,12 @@
               hidden
             >
               <div class="accordion-body">
-                <ul class="topic-list">
-                  <li>Modularización de código y buenas prácticas de mantenibilidad.</li>
-                  <li>Control de versiones con Git y flujo de trabajo en GitHub.</li>
-                  <li>Optimización de rendimiento y publicación de sitios estáticos.</li>
-                </ul>
+                <ol class="topic-list topic-list-numbered">
+                  <li>Los niños, niñas y adolescentes como sujetos de derechos</li>
+                  <li>Derechos de los niños, niñas y adolescentes</li>
+                  <li>Responsabilidad del adolescente infractor</li>
+                  <li>Juzgamiento de las infracciones que cometen los adolescentes infractores</li>
+                </ol>
               </div>
             </div>
           </article>
@@ -326,76 +390,105 @@
     </section>
 
     <!-- ===================================================================
-         4. ZONA DE APUNTES (#apuntes)
+         5. ZONA DE APUNTES (#apuntes)
          =================================================================== -->
-    <section id="apuntes" class="section section-alt" aria-labelledby="apuntes-title">
+    <section id="apuntes" class="section" aria-labelledby="apuntes-title">
       <div class="container">
         <header class="section-header">
-          <span class="section-eyebrow">Bitácora Técnica</span>
+          <span class="section-eyebrow">Bitácora Jurídico-Académica</span>
           <h2 id="apuntes-title" class="section-title">Zona de Apuntes</h2>
           <p class="section-lead">
-            Espacio preparado para documentar resúmenes de clase, fragmentos de código y diagramas.
+            Fichas jurídicas estructuradas y síntesis doctrinales de cada sesión de clase.
           </p>
         </header>
 
-        <!-- Cuadrícula escalable: duplicar <article class="note-card"> para nuevos apuntes -->
+        <!-- Cuadrícula escalable de apuntes -->
         <div class="notes-grid">
-          <article class="note-card">
+          <article class="note-card legal-sheet">
             <header class="note-header">
               <div class="note-meta">
-                <span class="tag tag-primary">Unidad 1</span>
-                <time datetime="2026-04-15">15 Abr 2026</time>
+                <span class="tag tag-primary">Unidad 1 &mdash; Nociones legales introductorias</span>
+                <time datetime="2026-10-12" class="note-date">12 de octubre de 2026</time>
               </div>
-              <h3 class="note-title">Plantilla de Apunte: Variables CSS y Tema Oscuro</h3>
+              <h3 class="note-title">Clase 1: Generalidades del Derecho</h3>
             </header>
 
-            <p class="note-excerpt">
-              El uso de <strong>Custom Properties</strong> en <code>:root</code> permite centralizar
-              colores, espaciados y tipografías, facilitando el cambio dinámico de tema mediante un
-              atributo <code>data-theme</code> en el elemento raíz.
-            </p>
+            <div class="legal-sections">
+              <!-- Bloque 1 -->
+              <section class="legal-block" aria-labelledby="clase1-concepto">
+                <div class="legal-block-header">
+                  <span class="legal-index">01</span>
+                  <h4 id="clase1-concepto" class="legal-block-title">¿Qué es el Derecho?</h4>
+                </div>
+                <p class="legal-text">
+                  Ciencia que estudia el conjunto de leyes que regulan la conducta de las personas en sociedad para garantizar su cumplimiento.
+                </p>
+              </section>
 
-            <!-- Bloque de código estilizado con botón de copia -->
-            <div class="code-block">
-              <div class="code-block-header">
-                <span class="code-lang">CSS</span>
-                <button type="button" class="copy-code-btn" aria-label="Copiar fragmento de código">
-                  Copiar
-                </button>
-              </div>
-              <pre><code>:root {
-  --bg-surface: #ffffff;
-  --text-primary: #0f172a;
-}
+              <!-- Bloque 2 -->
+              <section class="legal-block legal-block-accent" aria-labelledby="clase1-facultad">
+                <div class="legal-block-header">
+                  <span class="legal-index">02</span>
+                  <h4 id="clase1-facultad" class="legal-block-title">El Derecho como Facultad</h4>
+                </div>
+                <p class="legal-text">
+                  Potestad legal que posee una persona para exigir o ejercer un derecho reconocido.
+                </p>
+                <aside class="legal-example" aria-label="Ejemplo práctico">
+                  <span class="example-label">Ejemplo práctico</span>
+                  <p>
+                    El derecho a la alimentación de los hijos, que se garantiza mediante la pensión alimenticia.
+                  </p>
+                </aside>
+              </section>
 
-[data-theme="dark"] {
-  --bg-surface: #0f172a;
-  --text-primary: #f8fafc;
-}</code></pre>
+              <!-- Bloque 3: Cuadro comparativo -->
+              <section class="legal-block" aria-labelledby="clase1-division">
+                <div class="legal-block-header">
+                  <span class="legal-index">03</span>
+                  <h4 id="clase1-division" class="legal-block-title">División del Derecho (Cuadro Comparativo)</h4>
+                </div>
+
+                <div class="comparison-grid" role="group" aria-label="Comparación entre Derecho Público y Derecho Privado">
+                  <article class="comparison-card comparison-public">
+                    <header class="comparison-card-header">
+                      <span class="comparison-badge">Ámbito Estatal</span>
+                      <h5>Derecho Público</h5>
+                    </header>
+                    <p>
+                      Conjunto de leyes que regulan la conducta y las relaciones entre el
+                      <strong>Estado</strong> y las <strong>personas naturales</strong> (particulares).
+                    </p>
+                  </article>
+
+                  <article class="comparison-card comparison-private">
+                    <header class="comparison-card-header">
+                      <span class="comparison-badge">Ámbito Particular</span>
+                      <h5>Derecho Privado</h5>
+                    </header>
+                    <p>
+                      Conjunto de leyes que regulan la conducta y las relaciones únicamente entre
+                      <strong>personas</strong> (particulares).
+                    </p>
+                  </article>
+                </div>
+              </section>
             </div>
-
-            <!-- Contenedor reservado para diagramas explicativos -->
-            <figure class="diagram-slot">
-              <div class="diagram-placeholder">
-                <span>Espacio reservado para diagrama explicativo (SVG / Imagen)</span>
-              </div>
-              <figcaption>Figura 1.1: Flujo de herencia de variables CSS según el tema activo.</figcaption>
-            </figure>
           </article>
         </div>
       </div>
     </section>
 
     <!-- ===================================================================
-         5. TRABAJOS INDIVIDUALES (#trabajos)
+         6. TRABAJOS INDIVIDUALES (#trabajos)
          =================================================================== -->
-    <section id="trabajos" class="section" aria-labelledby="trabajos-title">
+    <section id="trabajos" class="section section-alt" aria-labelledby="trabajos-title">
       <div class="container">
         <header class="section-header">
           <span class="section-eyebrow">Prácticas y Talleres</span>
           <h2 id="trabajos-title" class="section-title">Trabajos Individuales</h2>
           <p class="section-lead">
-            Galería de ejercicios prácticos, talleres y laboratorios desarrollados durante el ciclo.
+            Espacio destinado para talleres normativos, análisis de casos y ensayos jurídicos desarrollados durante el semestre.
           </p>
         </header>
 
@@ -404,22 +497,21 @@
           <article class="work-card">
             <div class="work-card-body">
               <div class="work-meta">
-                <span class="work-type">Práctica 01</span>
-                <time datetime="2026-04-20">20 Abr 2026</time>
+                <span class="work-type">Taller 01</span>
+                <time datetime="2026-10-20">Por definir</time>
               </div>
-              <h3 class="work-title">Maquetación Semántica de Hoja de Vida</h3>
+              <h3 class="work-title">Análisis de Principios Constitucionales</h3>
               <p class="work-description">
-                Construcción de una página estructurada usando etiquetas semánticas HTML5 y
-                principios básicos de accesibilidad web.
+                Espacio reservado para el estudio de los artículos constitucionales vinculados con las finalidades del Sistema Nacional de Educación.
               </p>
-              <ul class="tech-tags" aria-label="Tecnologías utilizadas">
-                <li class="tech-tag">HTML5</li>
-                <li class="tech-tag">CSS3</li>
+              <ul class="tech-tags" aria-label="Temas asociados">
+                <li class="tech-tag">Unidad 1</li>
+                <li class="tech-tag">Constitución</li>
               </ul>
             </div>
             <footer class="work-card-footer">
-              <a href="#" class="btn btn-outline btn-sm" aria-disabled="true">Ver Código</a>
-              <a href="#" class="btn btn-primary btn-sm" aria-disabled="true">Ver Demo</a>
+              <a href="#" class="btn btn-outline btn-sm" aria-disabled="true">Ver Documento</a>
+              <a href="#" class="btn btn-primary btn-sm" aria-disabled="true">Pendiente</a>
             </footer>
           </article>
 
@@ -428,22 +520,20 @@
             <div class="work-card-body">
               <div class="work-meta">
                 <span class="work-type">Taller 02</span>
-                <time datetime="2026-05-04">04 May 2026</time>
+                <time datetime="2026-11-05">Por definir</time>
               </div>
-              <h3 class="work-title">Dashboard Responsivo con CSS Grid</h3>
+              <h3 class="work-title">Estructura del Sistema Educativo (LOEI)</h3>
               <p class="work-description">
-                Diseño de un panel administrativo adaptable a escritorio y móvil sin frameworks,
-                combinando Grid para la estructura general y Flexbox para componentes.
+                Espacio reservado para la sistematización de niveles, modalidades, régimen escolar y carrera docente conforme a la LOEI.
               </p>
-              <ul class="tech-tags" aria-label="Tecnologías utilizadas">
-                <li class="tech-tag">HTML5</li>
-                <li class="tech-tag">CSS Grid</li>
-                <li class="tech-tag">Flexbox</li>
+              <ul class="tech-tags" aria-label="Temas asociados">
+                <li class="tech-tag">Unidad 2</li>
+                <li class="tech-tag">LOEI</li>
               </ul>
             </div>
             <footer class="work-card-footer">
-              <a href="#" class="btn btn-outline btn-sm" aria-disabled="true">Ver Código</a>
-              <a href="#" class="btn btn-primary btn-sm" aria-disabled="true">Ver Demo</a>
+              <a href="#" class="btn btn-outline btn-sm" aria-disabled="true">Ver Documento</a>
+              <a href="#" class="btn btn-primary btn-sm" aria-disabled="true">Pendiente</a>
             </footer>
           </article>
 
@@ -451,23 +541,21 @@
           <article class="work-card">
             <div class="work-card-body">
               <div class="work-meta">
-                <span class="work-type">Práctica 03</span>
-                <time datetime="2026-05-18">18 May 2026</time>
+                <span class="work-type">Taller 03</span>
+                <time datetime="2026-11-25">Por definir</time>
               </div>
-              <h3 class="work-title">Gestor de Tareas con LocalStorage</h3>
+              <h3 class="work-title">Derechos de Niñez y Adolescencia</h3>
               <p class="work-description">
-                Aplicación interactiva en JavaScript Vanilla ES6+ para crear, filtrar y persistir
-                tareas académicas en el navegador.
+                Espacio reservado para el análisis de casos prácticos sobre protección integral y responsabilidad adolescente.
               </p>
-              <ul class="tech-tags" aria-label="Tecnologías utilizadas">
-                <li class="tech-tag">HTML5</li>
-                <li class="tech-tag">CSS3</li>
-                <li class="tech-tag">JS ES6+</li>
+              <ul class="tech-tags" aria-label="Temas asociados">
+                <li class="tech-tag">Unidad 4</li>
+                <li class="tech-tag">CNA</li>
               </ul>
             </div>
             <footer class="work-card-footer">
-              <a href="#" class="btn btn-outline btn-sm" aria-disabled="true">Ver Código</a>
-              <a href="#" class="btn btn-primary btn-sm" aria-disabled="true">Ver Demo</a>
+              <a href="#" class="btn btn-outline btn-sm" aria-disabled="true">Ver Documento</a>
+              <a href="#" class="btn btn-primary btn-sm" aria-disabled="true">Pendiente</a>
             </footer>
           </article>
         </div>
@@ -475,25 +563,24 @@
     </section>
 
     <!-- ===================================================================
-         6. CUESTIONARIO INTERACTIVO (#cuestionario)
+         7. CUESTIONARIO INTERACTIVO (#cuestionario)
          =================================================================== -->
-    <section id="cuestionario" class="section section-alt" aria-labelledby="cuestionario-title">
+    <section id="cuestionario" class="section" aria-labelledby="cuestionario-title">
       <div class="container">
         <header class="section-header">
           <span class="section-eyebrow">Autoevaluación</span>
           <h2 id="cuestionario-title" class="section-title">Cuestionario Interactivo</h2>
           <p class="section-lead">
-            Módulo de repaso para reforzar los conocimientos clave de cada unidad.
+            Módulo de repaso normativo para reforzar los conocimientos clave de cada unidad didáctica.
           </p>
         </header>
 
         <article class="feature-card">
           <div class="feature-content">
             <span class="status-pill">Próximamente</span>
-            <h3 class="feature-title">Banco de Preguntas de la Asignatura</h3>
+            <h3 class="feature-title">Banco de Preguntas de Legislación Educativa</h3>
             <p class="feature-description">
-              Aquí se vinculará el cuestionario interactivo externo (formularios, simuladores o
-              aplicación web dedicada) para practicar antes de cada evaluación parcial.
+              Aquí se vinculará el cuestionario interactivo de la asignatura (Constitución, LOEI, Reglamento General y Código de la Niñez y la Adolescencia) para practicar antes de cada evaluación parcial.
             </p>
           </div>
           <div class="feature-action">
@@ -511,15 +598,15 @@
     </section>
 
     <!-- ===================================================================
-         7. EVALUACIONES (#evaluaciones)
+         8. EVALUACIONES (#evaluaciones)
          =================================================================== -->
-    <section id="evaluaciones" class="section" aria-labelledby="evaluaciones-title">
+    <section id="evaluaciones" class="section section-alt" aria-labelledby="evaluaciones-title">
       <div class="container">
         <header class="section-header">
           <span class="section-eyebrow">Seguimiento Académico</span>
           <h2 id="evaluaciones-title" class="section-title">Evaluaciones</h2>
           <p class="section-lead">
-            Registro de exámenes parciales, proyectos finales, evidencias y calificaciones.
+            Registro de exámenes parciales, evaluaciones finales, evidencias y calificaciones.
           </p>
         </header>
 
@@ -535,7 +622,7 @@
           </div>
           <div class="summary-card">
             <span class="summary-label">Promedio Actual</span>
-            <strong class="summary-value">-- / 10</strong>
+            <strong class="summary-value">-- / 20</strong>
           </div>
         </div>
 
@@ -553,25 +640,25 @@
             </thead>
             <tbody>
               <tr>
-                <td>Examen Primer Parcial</td>
-                <td>Teórico - Práctico</td>
+                <td>Evaluación Primer Hemisemestre</td>
+                <td>Teórico - Normativa</td>
                 <td>Por definir</td>
                 <td><span class="muted-text">Pendiente</span></td>
-                <td><span class="grade-badge grade-pending">-- / 10</span></td>
+                <td><span class="grade-badge grade-pending">-- / 20</span></td>
               </tr>
               <tr>
-                <td>Examen Segundo Parcial</td>
-                <td>Desarrollo Frontend</td>
+                <td>Evaluación Segundo Hemisemestre</td>
+                <td>Análisis de Casos</td>
                 <td>Por definir</td>
                 <td><span class="muted-text">Pendiente</span></td>
-                <td><span class="grade-badge grade-pending">-- / 10</span></td>
+                <td><span class="grade-badge grade-pending">-- / 20</span></td>
               </tr>
               <tr>
-                <td>Proyecto Integrador Final</td>
-                <td>Proyecto</td>
+                <td>Portafolio Académico Integrador</td>
+                <td>Proyecto Final</td>
                 <td>Por definir</td>
                 <td><span class="muted-text">Pendiente</span></td>
-                <td><span class="grade-badge grade-pending">-- / 10</span></td>
+                <td><span class="grade-badge grade-pending">-- / 20</span></td>
               </tr>
             </tbody>
           </table>
@@ -580,35 +667,35 @@
     </section>
 
     <!-- ===================================================================
-         8. ZONA EXTENSIBLE (#recursos-extra)
+         9. ZONA EXTENSIBLE (#recursos-extra)
          =================================================================== -->
-    <section id="recursos-extra" class="section section-alt" aria-labelledby="recursos-title">
+    <section id="recursos-extra" class="section" aria-labelledby="recursos-title">
       <div class="container">
         <header class="section-header">
           <span class="section-eyebrow">Espacio Modular</span>
           <h2 id="recursos-title" class="section-title">Recursos Adicionales</h2>
           <p class="section-lead">
-            Zona extensible preparada para incorporar glosario técnico, bibliografía o proyectos grupales.
+            Zona extensible preparada para incorporar glosario jurídico, normativa vigente o proyectos grupales.
           </p>
         </header>
 
         <div class="extensible-grid">
           <article class="extensible-card">
-            <h3>Glosario Técnico</h3>
+            <h3>Glosario Jurídico</h3>
             <p>
-              Espacio reservado para definiciones clave de HTML, CSS, JavaScript y arquitectura web.
+              Espacio reservado para definiciones clave de derecho constitucional, debido proceso y legislación escolar.
             </p>
           </article>
           <article class="extensible-card">
-            <h3>Bibliografía y Enlaces</h3>
+            <h3>Normativa y Bibliografía</h3>
             <p>
-              Espacio reservado para referencias oficiales (MDN Web Docs, especificaciones W3C y libros).
+              Espacio reservado para referencias oficiales: Constitución del Ecuador, LOEI, Reglamento General y CNA.
             </p>
           </article>
           <article class="extensible-card">
-            <h3>Proyectos Grupales</h3>
+            <h3>Exposiciones y Grupos</h3>
             <p>
-              Espacio reservado para documentar colaboraciones, repositorios compartidos y entregables.
+              Espacio reservado para documentar colaboraciones, presentaciones y análisis jurisprudenciales.
             </p>
           </article>
         </div>
@@ -622,8 +709,8 @@
   <footer class="site-footer">
     <div class="container footer-content">
       <p>
-        &copy; <span id="current-year">2026</span> Portafolio Académico Web &middot;
-        Construido con HTML5, CSS3 y JavaScript Vanilla.
+        &copy; <span id="current-year">2026</span> Portafolio Académico &mdash; Legislación Educativa (FIP04P0CE4.1) &middot;
+        Universidad Central del Ecuador.
       </p>
       <a href="#portada" class="back-to-top">Volver arriba &uarr;</a>
     </div>

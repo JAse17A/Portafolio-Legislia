@@ -170,7 +170,21 @@
   }
 
   /**
-   * 6. Actualiza el año del pie de página automáticamente.
+   * 6. Evita que los enlaces marcados como deshabilitados desplacen la página.
+   */
+  function initDisabledLinks() {
+    const disabledLinks = document.querySelectorAll('a[aria-disabled="true"]');
+    if (!disabledLinks.length) return;
+
+    disabledLinks.forEach((link) => {
+      link.addEventListener('click', (event) => {
+        event.preventDefault();
+      });
+    });
+  }
+
+  /**
+   * 7. Actualiza el año del pie de página automáticamente.
    */
   function initFooterYear() {
     const yearEl = document.getElementById('current-year');
@@ -186,6 +200,7 @@
     initScrollSpy();
     initAccordions();
     initCodeCopyButtons();
+    initDisabledLinks();
     initFooterYear();
   });
 })();

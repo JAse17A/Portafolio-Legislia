@@ -1,43 +1,48 @@
 /* ==========================================================================
-   PORTAFOLIO ACADÉMICO WEB - HOJA DE ESTILOS MODULAR
-   Arquitectura basada en variables CSS, Grid, Flexbox y modo Claro/Oscuro.
+   PORTAFOLIO ACADÉMICO - HOJA DE ESTILOS JURÍDICO-ACADÉMICA INSTITUCIONAL
+   Arquitectura modular basada en variables CSS, Grid, Flexbox y modo Claro/Oscuro.
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
    1. Variables de Diseño (Modo Claro por defecto)
    -------------------------------------------------------------------------- */
 :root {
-  /* Colores base */
+  /* Colores base: blancos limpios y grises pizarra */
   --bg-page: #f8fafc;
   --bg-surface: #ffffff;
   --bg-alt: #f1f5f9;
-  --bg-code: #0f172a;
-  --bg-code-header: #1e293b;
+  --bg-code: #0f2242;
+  --bg-code-header: #16305c;
 
   /* Texto */
   --text-primary: #0f172a;
-  --text-secondary: #475569;
+  --text-secondary: #334155;
   --text-muted: #64748b;
   --text-code: #e2e8f0;
 
-  /* Marca y acentos */
-  --accent: #2563eb;
-  --accent-hover: #1d4ed8;
-  --accent-soft: rgba(37, 99, 235, 0.1);
-  --accent-secondary: #0ea5e9;
+  /* Marca y acentos: Azul marino profundo y dorado/ámbar sutil */
+  --accent: #143263;
+  --accent-hover: #0d2347;
+  --accent-soft: rgba(20, 50, 99, 0.08);
+  --accent-secondary: #1e4b8f;
+
+  --gold: #b58529;
+  --gold-soft: rgba(181, 133, 41, 0.12);
+  --gold-border: rgba(181, 133, 41, 0.35);
 
   /* Bordes y sombras */
-  --border-color: #e2e8f0;
-  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
-  --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+  --border-color: #dbe3ee;
+  --shadow-sm: 0 1px 3px rgba(15, 34, 66, 0.06);
+  --shadow-md: 0 12px 28px -6px rgba(15, 34, 66, 0.1);
 
   /* Tipografía */
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-serif: Georgia, Cambria, "Times New Roman", Times, serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
 
   /* Layout y radios */
-  --container-max: 1120px;
-  --header-height: 70px;
+  --container-max: 1140px;
+  --header-height: 72px;
   --radius-sm: 6px;
   --radius-md: 12px;
   --radius-lg: 18px;
@@ -48,25 +53,29 @@
    2. Variables de Modo Oscuro
    -------------------------------------------------------------------------- */
 [data-theme="dark"] {
-  --bg-page: #0b1120;
-  --bg-surface: #111827;
-  --bg-alt: #0f172a;
-  --bg-code: #020617;
-  --bg-code-header: #1e293b;
+  --bg-page: #071021;
+  --bg-surface: #0d1930;
+  --bg-alt: #0a1428;
+  --bg-code: #040a16;
+  --bg-code-header: #132544;
 
   --text-primary: #f8fafc;
   --text-secondary: #cbd5e1;
   --text-muted: #94a3b8;
   --text-code: #e2e8f0;
 
-  --accent: #3b82f6;
-  --accent-hover: #60a5fa;
-  --accent-soft: rgba(59, 130, 246, 0.16);
-  --accent-secondary: #38bdf8;
+  --accent: #5b8def;
+  --accent-hover: #7aa4f5;
+  --accent-soft: rgba(91, 141, 239, 0.14);
+  --accent-secondary: #93c5fd;
 
-  --border-color: #1e293b;
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
-  --shadow-md: 0 12px 28px -6px rgba(0, 0, 0, 0.45);
+  --gold: #dfb45a;
+  --gold-soft: rgba(223, 180, 90, 0.15);
+  --gold-border: rgba(223, 180, 90, 0.35);
+
+  --border-color: #1c2f52;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 14px 32px -8px rgba(0, 0, 0, 0.55);
 }
 
 /* --------------------------------------------------------------------------
@@ -102,6 +111,7 @@ h1,
 h2,
 h3,
 h4,
+h5,
 p,
 ul,
 ol,
@@ -154,7 +164,6 @@ pre {
 
 .section {
   padding-block: 4.5rem;
-  /* Compensa la altura de la barra fija al navegar con anclas */
   scroll-margin-top: var(--header-height);
 }
 
@@ -164,25 +173,27 @@ pre {
 }
 
 .section-header {
-  max-width: 680px;
+  max-width: 720px;
   margin-bottom: 2.5rem;
 }
 
 .section-eyebrow {
   display: inline-block;
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--gold);
   margin-bottom: 0.4rem;
 }
 
 .section-title {
-  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
-  line-height: 1.2;
-  letter-spacing: -0.02em;
+  font-family: var(--font-serif);
+  font-size: clamp(1.65rem, 2.6vw, 2.25rem);
+  line-height: 1.22;
+  letter-spacing: -0.015em;
   margin-bottom: 0.6rem;
+  color: var(--text-primary);
 }
 
 .section-lead {
@@ -201,7 +212,7 @@ pre {
   padding: 0.7rem 1.25rem;
   border-radius: var(--radius-sm);
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.94rem;
   border: 1px solid transparent;
   cursor: pointer;
   transition: background-color var(--transition), color var(--transition),
@@ -233,7 +244,7 @@ pre {
 }
 
 .btn-secondary:hover {
-  border-color: var(--accent);
+  border-color: var(--gold);
   color: var(--accent);
 }
 
@@ -260,10 +271,16 @@ pre {
   display: inline-block;
   font-size: 0.78rem;
   font-weight: 600;
-  padding: 0.25rem 0.65rem;
+  padding: 0.25rem 0.7rem;
   border-radius: 999px;
   background-color: var(--accent-soft);
   color: var(--accent);
+}
+
+.badge-gold {
+  background-color: var(--gold-soft);
+  color: var(--gold);
+  border: 1px solid var(--gold-border);
 }
 
 /* --------------------------------------------------------------------------
@@ -274,7 +291,7 @@ pre {
   top: 0;
   z-index: 100;
   height: var(--header-height);
-  background-color: color-mix(in srgb, var(--bg-surface) 88%, transparent);
+  background-color: color-mix(in srgb, var(--bg-surface) 90%, transparent);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border-color);
 }
@@ -284,7 +301,7 @@ pre {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
+  gap: 0.9rem;
 }
 
 .brand {
@@ -292,7 +309,7 @@ pre {
   align-items: center;
   gap: 0.55rem;
   font-weight: 700;
-  font-size: 1.05rem;
+  font-size: 1.02rem;
   flex-shrink: 0;
 }
 
@@ -302,29 +319,32 @@ pre {
   width: 34px;
   height: 34px;
   border-radius: var(--radius-sm);
-  background-color: var(--accent);
-  color: #ffffff;
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
+  background: linear-gradient(135deg, var(--accent), #0b1c3a);
+  border: 1px solid var(--gold-border);
+  color: var(--gold);
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  font-weight: 700;
 }
 
 .brand-accent {
-  color: var(--accent);
+  color: var(--gold);
   margin-left: 0.2rem;
 }
 
 .nav-menu {
   display: flex;
   align-items: center;
-  gap: 0.25rem;
+  gap: 0.15rem;
 }
 
 .nav-link {
-  padding: 0.45rem 0.7rem;
+  padding: 0.42rem 0.62rem;
   border-radius: var(--radius-sm);
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 500;
   color: var(--text-secondary);
+  white-space: nowrap;
   transition: color var(--transition), background-color var(--transition);
 }
 
@@ -363,7 +383,7 @@ pre {
 }
 
 .theme-toggle:hover {
-  border-color: var(--accent);
+  border-color: var(--gold);
 }
 
 .menu-toggle {
@@ -393,34 +413,52 @@ pre {
    7. Sección 1: Portada (#portada)
    -------------------------------------------------------------------------- */
 .hero {
-  padding-block: 5rem 4.5rem;
+  padding-block: 4.75rem 4.25rem;
+  position: relative;
 }
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.25fr 0.95fr;
-  gap: 2.5rem;
+  grid-template-columns: 1.3fr 0.85fr;
+  gap: 2.75rem;
   align-items: center;
 }
 
+.hero-institution {
+  margin-top: 1rem;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.01em;
+}
+
+.hero-faculty {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-top: 0.2rem;
+}
+
+.hero-career {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-top: 0.15rem;
+}
+
 .hero-title {
-  font-size: clamp(2rem, 4vw, 3.1rem);
-  line-height: 1.15;
-  letter-spacing: -0.03em;
-  margin-block: 0.9rem 1rem;
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.8vw, 3rem);
+  line-height: 1.16;
+  letter-spacing: -0.02em;
+  margin-block: 1rem 1rem;
 }
 
 .text-gradient {
-  background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
+  background: linear-gradient(135deg, var(--accent), var(--gold));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-}
-
-.hero-subtitle {
-  font-size: 1.05rem;
-  color: var(--text-primary);
-  margin-bottom: 0.75rem;
 }
 
 .hero-description {
@@ -435,55 +473,134 @@ pre {
   gap: 0.85rem;
 }
 
-.hero-card {
-  background-color: var(--bg-code);
-  border-radius: var(--radius-md);
+.hero-seal-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-surface);
   border: 1px solid var(--border-color);
+  border-top: 4px solid var(--gold);
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.75rem;
   box-shadow: var(--shadow-md);
-  overflow: hidden;
+  text-align: center;
 }
 
-.hero-card-header {
+.hero-seal-frame {
+  width: 100%;
   display: flex;
   align-items: center;
-  gap: 0.45rem;
-  padding: 0.75rem 1rem;
-  background-color: var(--bg-code-header);
-  color: var(--text-code);
+  justify-content: center;
+  padding: 0.75rem;
+  border-radius: var(--radius-md);
+  background-color: #ffffff;
+  border: 1px solid var(--border-color);
+}
+
+.hero-seal-img {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: 240px;
+  object-fit: contain;
+}
+
+.hero-seal-caption {
+  margin-top: 1.15rem;
+}
+
+.seal-code {
+  display: inline-block;
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.05em;
 }
 
-.dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-}
-
-.dot-red { background-color: #ef4444; }
-.dot-amber { background-color: #f59e0b; }
-.dot-green { background-color: #10b981; }
-
-.hero-card-title {
-  margin-left: 0.4rem;
-  opacity: 0.85;
-}
-
-.hero-code {
-  padding: 1.25rem;
-  margin: 0;
-  color: var(--text-code);
-  font-size: 0.88rem;
-  line-height: 1.6;
-  overflow-x: auto;
+.seal-meta {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
 }
 
 /* --------------------------------------------------------------------------
-   8. Sección 2: Datos Informativos (#datos-informativos)
+   8. Sección 2: Horario de Clases (#horario)
+   -------------------------------------------------------------------------- */
+.schedule-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.schedule-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.1rem;
+  margin-bottom: 1.1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.schedule-doc-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.schedule-doc-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.schedule-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.pdf-embed-wrapper {
+  width: 100%;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-alt);
+}
+
+.pdf-frame {
+  display: block;
+  width: 100%;
+  height: clamp(440px, 66vh, 740px);
+  border: none;
+}
+
+.pdf-fallback-note {
+  margin-top: 0.9rem;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.pdf-fallback-note a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+/* --------------------------------------------------------------------------
+   9. Sección 3: Datos Informativos (#datos-informativos)
    -------------------------------------------------------------------------- */
 .profile-card {
   display: grid;
-  grid-template-columns: 280px 1fr;
+  grid-template-columns: 270px 1fr;
   gap: 2rem;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-color);
@@ -496,6 +613,7 @@ pre {
   display: flex;
   flex-direction: column;
   align-items: center;
+  justify-content: center;
   text-align: center;
   padding-right: 1.5rem;
   border-right: 1px solid var(--border-color);
@@ -507,22 +625,25 @@ pre {
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font-size: 1.6rem;
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
   font-weight: 700;
-  background: linear-gradient(135deg, var(--accent), var(--accent-secondary));
+  background: linear-gradient(135deg, var(--accent), #0b1c3a);
+  border: 2px solid var(--gold);
   color: #ffffff;
   margin-bottom: 1rem;
 }
 
 .profile-name {
-  font-size: 1.15rem;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
   margin-bottom: 0.25rem;
 }
 
 .profile-role {
   color: var(--text-muted);
-  font-size: 0.92rem;
-  margin-bottom: 1.1rem;
+  font-size: 0.9rem;
+  margin-bottom: 1.15rem;
 }
 
 .profile-links {
@@ -534,8 +655,8 @@ pre {
 
 .info-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.1rem;
   align-content: center;
 }
 
@@ -547,21 +668,35 @@ pre {
 }
 
 .info-item dt {
-  font-size: 0.78rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--text-muted);
+  letter-spacing: 0.06em;
+  color: var(--gold);
   margin-bottom: 0.25rem;
 }
 
 .info-item dd {
   font-weight: 600;
   color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+.info-subtext {
+  display: block;
+  font-weight: 500;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  margin-top: 0.15rem;
+}
+
+.info-subtext a {
+  color: var(--accent);
+  text-decoration: underline;
 }
 
 /* --------------------------------------------------------------------------
-   9. Sección 3: Sílabo - Acordeón (#silabo)
+   10. Sección 4: Sílabo - Acordeón (#silabo)
    -------------------------------------------------------------------------- */
 .accordion {
   display: grid;
@@ -620,7 +755,7 @@ pre {
   left: 0;
   width: 100%;
   height: 2px;
-  background-color: var(--accent);
+  background-color: var(--gold);
   transition: transform var(--transition);
 }
 
@@ -639,142 +774,203 @@ pre {
 
 .topic-list {
   display: grid;
-  gap: 0.55rem;
+  gap: 0.6rem;
   padding-top: 1rem;
   color: var(--text-secondary);
 }
 
-.topic-list li {
-  position: relative;
-  padding-left: 1.2rem;
+.topic-list-numbered {
+  counter-reset: topic-counter;
 }
 
-.topic-list li::before {
-  content: "•";
+.topic-list-numbered li {
+  counter-increment: topic-counter;
+  position: relative;
+  padding-left: 2rem;
+}
+
+.topic-list-numbered li::before {
+  content: counter(topic-counter) ".";
   position: absolute;
   left: 0;
-  color: var(--accent);
+  color: var(--gold);
   font-weight: 700;
+  font-family: var(--font-serif);
 }
 
 /* --------------------------------------------------------------------------
-   10. Sección 4: Zona de Apuntes (#apuntes)
+   11. Sección 5: Zona de Apuntes (#apuntes) — Ficha Jurídica
    -------------------------------------------------------------------------- */
 .notes-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-  gap: 1.5rem;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
 }
 
 .note-card {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-color);
-  border-radius: var(--radius-md);
-  padding: 1.5rem;
+  border-radius: var(--radius-lg);
+  padding: 2rem;
   box-shadow: var(--shadow-sm);
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  gap: 1.5rem;
+}
+
+.legal-sheet {
+  border-top: 4px solid var(--gold);
+}
+
+.note-header {
+  padding-bottom: 1.15rem;
+  border-bottom: 1px solid var(--border-color);
 }
 
 .note-meta {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 0.5rem;
-  margin-bottom: 0.6rem;
-  font-size: 0.85rem;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.86rem;
   color: var(--text-muted);
+}
+
+.note-date {
+  font-weight: 600;
+  color: var(--gold);
 }
 
 .note-title {
-  font-size: 1.2rem;
-  line-height: 1.3;
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+  line-height: 1.28;
+  color: var(--text-primary);
 }
 
-.note-excerpt {
-  color: var(--text-secondary);
+.legal-sections {
+  display: grid;
+  gap: 1.35rem;
 }
 
-.note-excerpt code {
-  background-color: var(--accent-soft);
-  color: var(--accent);
-  padding: 0.1rem 0.35rem;
-  border-radius: 4px;
-  font-size: 0.88em;
-}
-
-/* Bloques de código estilizados para apuntes */
-.code-block {
-  border-radius: var(--radius-sm);
-  overflow: hidden;
+.legal-block {
+  padding: 1.25rem 1.35rem;
+  background-color: var(--bg-alt);
   border: 1px solid var(--border-color);
-  background-color: var(--bg-code);
+  border-radius: var(--radius-md);
 }
 
-.code-block-header {
+.legal-block-accent {
+  border-left: 4px solid var(--gold);
+}
+
+.legal-block-header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: 0.45rem 0.9rem;
-  background-color: var(--bg-code-header);
-  color: var(--text-code);
-  font-size: 0.78rem;
+  gap: 0.75rem;
+  margin-bottom: 0.65rem;
 }
 
-.code-lang {
+.legal-index {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  color: #ffffff;
   font-family: var(--font-mono);
+  font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 0.04em;
+  flex-shrink: 0;
 }
 
-.copy-code-btn {
-  background: rgba(255, 255, 255, 0.1);
-  color: #f8fafc;
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  border-radius: 4px;
-  padding: 0.2rem 0.55rem;
-  font-size: 0.75rem;
-  cursor: pointer;
-  transition: background-color var(--transition);
+.legal-block-title {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  color: var(--text-primary);
 }
 
-.copy-code-btn:hover {
-  background: rgba(255, 255, 255, 0.2);
+.legal-text {
+  color: var(--text-secondary);
+  font-size: 0.98rem;
 }
 
-.code-block pre {
-  margin: 0;
-  padding: 1rem;
-  color: var(--text-code);
-  font-size: 0.86rem;
-  line-height: 1.55;
-  overflow-x: auto;
-}
-
-.diagram-slot {
-  display: grid;
-  gap: 0.45rem;
-}
-
-.diagram-placeholder {
-  border: 2px dashed var(--border-color);
+.legal-example {
+  margin-top: 0.95rem;
+  padding: 0.85rem 1rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--gold-border);
   border-radius: var(--radius-sm);
-  padding: 1.5rem 1rem;
-  text-align: center;
-  color: var(--text-muted);
-  font-size: 0.9rem;
-  background-color: var(--bg-alt);
 }
 
-.diagram-slot figcaption {
-  font-size: 0.82rem;
+.example-label {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--gold);
+  margin-bottom: 0.25rem;
+}
+
+.legal-example p {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+}
+
+.comparison-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 0.85rem;
+}
+
+.comparison-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.comparison-public {
+  border-top: 3px solid var(--accent);
+}
+
+.comparison-private {
+  border-top: 3px solid var(--gold);
+}
+
+.comparison-card-header {
+  margin-bottom: 0.6rem;
+}
+
+.comparison-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
   color: var(--text-muted);
-  text-align: center;
+  margin-bottom: 0.25rem;
+}
+
+.comparison-card h5 {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  color: var(--text-primary);
+}
+
+.comparison-card p {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
 }
 
 /* --------------------------------------------------------------------------
-   11. Sección 5: Trabajos Individuales (#trabajos)
+   12. Sección 6: Trabajos Individuales (#trabajos)
    -------------------------------------------------------------------------- */
 .cards-grid {
   display: grid;
@@ -810,10 +1006,11 @@ pre {
 
 .work-type {
   font-weight: 700;
-  color: var(--accent);
+  color: var(--gold);
 }
 
 .work-title {
+  font-family: var(--font-serif);
   font-size: 1.15rem;
   margin-bottom: 0.6rem;
 }
@@ -849,7 +1046,7 @@ pre {
 }
 
 /* --------------------------------------------------------------------------
-   12. Sección 6: Cuestionario Interactivo (#cuestionario)
+   13. Sección 7: Cuestionario Interactivo (#cuestionario)
    -------------------------------------------------------------------------- */
 .feature-card {
   display: flex;
@@ -860,7 +1057,7 @@ pre {
   padding: 2rem;
   background-color: var(--bg-surface);
   border: 1px solid var(--border-color);
-  border-left: 4px solid var(--accent);
+  border-left: 4px solid var(--gold);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-sm);
 }
@@ -870,6 +1067,7 @@ pre {
 }
 
 .feature-title {
+  font-family: var(--font-serif);
   font-size: 1.3rem;
   margin-block: 0.6rem 0.5rem;
 }
@@ -879,7 +1077,7 @@ pre {
 }
 
 /* --------------------------------------------------------------------------
-   13. Sección 7: Evaluaciones (#evaluaciones)
+   14. Sección 8: Evaluaciones (#evaluaciones)
    -------------------------------------------------------------------------- */
 .summary-grid {
   display: grid;
@@ -931,9 +1129,9 @@ pre {
 
 .eval-table th {
   background-color: var(--bg-alt);
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
   color: var(--text-muted);
 }
 
@@ -961,7 +1159,7 @@ pre {
 }
 
 /* --------------------------------------------------------------------------
-   14. Sección 8: Zona Extensible (#recursos-extra) y Footer
+   15. Sección 9: Zona Extensible (#recursos-extra) y Footer
    -------------------------------------------------------------------------- */
 .extensible-grid {
   display: grid;
@@ -977,6 +1175,7 @@ pre {
 }
 
 .extensible-card h3 {
+  font-family: var(--font-serif);
   font-size: 1.08rem;
   margin-bottom: 0.5rem;
 }
@@ -1012,9 +1211,9 @@ pre {
 }
 
 /* --------------------------------------------------------------------------
-   15. Diseño Responsivo (Tablets y Móviles)
+   16. Diseño Responsivo (Tablets y Móviles)
    -------------------------------------------------------------------------- */
-@media (max-width: 960px) {
+@media (max-width: 1024px) {
   .menu-toggle {
     display: flex;
   }
@@ -1067,6 +1266,12 @@ pre {
   }
 }
 
+@media (max-width: 720px) {
+  .comparison-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 560px) {
   .section {
     padding-block: 3.25rem;
@@ -1077,7 +1282,9 @@ pre {
   }
 
   .profile-card,
-  .feature-card {
+  .feature-card,
+  .note-card,
+  .schedule-card {
     padding: 1.25rem;
   }
 }
