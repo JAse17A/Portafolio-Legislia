@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Portafolio Académico Web modular: apuntes técnicos, sílabo, trabajos individuales, evaluaciones y recursos de la asignatura."
+  />
+  <title>Portafolio Académico | Desarrollo Web</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Enlace de accesibilidad para saltar directamente al contenido -->
+  <a class="skip-link" href="#portada">Ir al contenido principal</a>
+
+  <!-- ===================================================================
+       BARRA DE NAVEGACIÓN FIJA (STICKY NAVBAR)
+       =================================================================== -->
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a href="#portada" class="brand" aria-label="Inicio del Portafolio Académico">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-text">Portafolio<span class="brand-accent">Académico</span></span>
+      </a>
+
+      <!-- Controles móviles: cambio de tema + botón hamburguesa -->
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="theme-toggle"
+          aria-label="Cambiar a modo oscuro"
+          aria-pressed="false"
+          title="Alternar modo claro / oscuro"
+        >
+          <span class="theme-icon" aria-hidden="true">🌙</span>
+          <span class="theme-label">Oscuro</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menú de navegación"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+
+      <!-- Enlaces a las 8 secciones requeridas -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#portada" class="nav-link active">Portada</a></li>
+        <li><a href="#datos-informativos" class="nav-link">Datos</a></li>
+        <li><a href="#silabo" class="nav-link">Sílabo</a></li>
+        <li><a href="#apuntes" class="nav-link">Apuntes</a></li>
+        <li><a href="#trabajos" class="nav-link">Trabajos</a></li>
+        <li><a href="#cuestionario" class="nav-link">Cuestionario</a></li>
+        <li><a href="#evaluaciones" class="nav-link">Evaluaciones</a></li>
+        <li><a href="#recursos-extra" class="nav-link">Recursos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         1. PORTADA (#portada)
+         =================================================================== -->
+    <section id="portada" class="section hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Período Académico 2026 - 2027</span>
+          <h1 id="hero-title" class="hero-title">
+            Portafolio Académico de <span class="text-gradient">Desarrollo Web</span>
+          </h1>
+          <p class="hero-subtitle">
+            <strong>Asignatura:</strong> Arquitectura y Programación Frontend &middot;
+            <strong>Carrera / Semestre:</strong> Ingeniería en Sistemas / 5.º Semestre
+          </p>
+          <p class="hero-description">
+            Espacio centralizado para documentar apuntes técnicos, prácticas de laboratorio,
+            avances del sílabo, evaluaciones y recursos de aprendizaje continuo.
+          </p>
+          <div class="hero-actions">
+            <a href="#silabo" class="btn btn-primary">Explorar Contenidos</a>
+            <a href="#datos-informativos" class="btn btn-secondary">Ver Datos del Estudiante</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Resumen de estructura del portafolio">
+          <div class="hero-card-header">
+            <span class="dot dot-red" aria-hidden="true"></span>
+            <span class="dot dot-amber" aria-hidden="true"></span>
+            <span class="dot dot-green" aria-hidden="true"></span>
+            <span class="hero-card-title">portafolio.config.json</span>
+          </div>
+          <pre class="hero-code"><code>{
+  "arquitectura": "HTML5 + CSS3 + JS ES6+",
+  "estructura": "Modular por secciones",
+  "temas": ["Claro", "Oscuro"],
+  "estado": "Listo para escalar"
+}</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. DATOS INFORMATIVOS (#datos-informativos)
+         =================================================================== -->
+    <section id="datos-informativos" class="section section-alt" aria-labelledby="datos-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Información General</span>
+          <h2 id="datos-title" class="section-title">Datos Informativos</h2>
+          <p class="section-lead">
+            Ficha académica del estudiante, institución y contexto de la asignatura.
+          </p>
+        </header>
+
+        <article class="profile-card">
+          <div class="profile-aside">
+            <div class="avatar-placeholder" aria-hidden="true">ES</div>
+            <h3 class="profile-name">[Nombre Completo del Estudiante]</h3>
+            <p class="profile-role">Estudiante de Pregrado</p>
+            <div class="profile-links">
+              <a
+                href="https://github.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm"
+              >
+                GitHub
+              </a>
+              <a href="mailto:estudiante@universidad.edu" class="btn btn-outline btn-sm">
+                Correo
+              </a>
+            </div>
+          </div>
+
+          <dl class="info-grid">
+            <div class="info-item">
+              <dt>Institución / Universidad</dt>
+              <dd>[Nombre de la Universidad]</dd>
+            </div>
+            <div class="info-item">
+              <dt>Facultad / Carrera</dt>
+              <dd>[Facultad de Ingeniería / Carrera]</dd>
+            </div>
+            <div class="info-item">
+              <dt>Asignatura</dt>
+              <dd>[Nombre de la Asignatura]</dd>
+            </div>
+            <div class="info-item">
+              <dt>Docente</dt>
+              <dd>[Título y Nombre del Docente]</dd>
+            </div>
+            <div class="info-item">
+              <dt>Período Académico</dt>
+              <dd>[Ej. Abril 2026 - Agosto 2026]</dd>
+            </div>
+            <div class="info-item">
+              <dt>Paralelo / Modalidad</dt>
+              <dd>[Ej. Paralelo A &middot; Presencial]</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. CONTENIDOS DEL SÍLABO (#silabo)
+         =================================================================== -->
+    <section id="silabo" class="section" aria-labelledby="silabo-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Plan de Estudios</span>
+          <h2 id="silabo-title" class="section-title">Contenidos del Sílabo</h2>
+          <p class="section-lead">
+            Unidades temáticas de la materia organizadas en módulos desplegables.
+          </p>
+        </header>
+
+        <div class="accordion" id="silabo-accordion">
+          <!-- Unidad 1 -->
+          <article class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="true"
+                aria-controls="unidad-1-panel"
+                id="unidad-1-btn"
+              >
+                <span class="accordion-title-group">
+                  <span class="unit-badge">Unidad 1</span>
+                  <span>Fundamentos de la Web y HTML5 Semántico</span>
+                </span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div
+              id="unidad-1-panel"
+              class="accordion-panel"
+              role="region"
+              aria-labelledby="unidad-1-btn"
+            >
+              <div class="accordion-body">
+                <ul class="topic-list">
+                  <li>Arquitectura cliente-servidor y protocolo HTTP/HTTPS.</li>
+                  <li>Estructura semántica de documentos HTML5 y accesibilidad (ARIA).</li>
+                  <li>Formularios nativos, validación y metadatos SEO.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Unidad 2 -->
+          <article class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="unidad-2-panel"
+                id="unidad-2-btn"
+              >
+                <span class="accordion-title-group">
+                  <span class="unit-badge">Unidad 2</span>
+                  <span>CSS3 Moderno, Layout y Diseño Responsivo</span>
+                </span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div
+              id="unidad-2-panel"
+              class="accordion-panel"
+              role="region"
+              aria-labelledby="unidad-2-btn"
+              hidden
+            >
+              <div class="accordion-body">
+                <ul class="topic-list">
+                  <li>Modelo de caja, especificidad y variables CSS (Custom Properties).</li>
+                  <li>Maquetación con Flexbox y CSS Grid Layout.</li>
+                  <li>Media queries, enfoque Mobile-First y sistemas de temas (Claro/Oscuro).</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Unidad 3 -->
+          <article class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="unidad-3-panel"
+                id="unidad-3-btn"
+              >
+                <span class="accordion-title-group">
+                  <span class="unit-badge">Unidad 3</span>
+                  <span>JavaScript ES6+ y Manipulación del DOM</span>
+                </span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div
+              id="unidad-3-panel"
+              class="accordion-panel"
+              role="region"
+              aria-labelledby="unidad-3-btn"
+              hidden
+            >
+              <div class="accordion-body">
+                <ul class="topic-list">
+                  <li>Sintaxis moderna ES6+: módulos, desestructuración y funciones flecha.</li>
+                  <li>Eventos del DOM, delegación y actualización dinámica de la interfaz.</li>
+                  <li>Persistencia local con Web Storage (<code>localStorage</code>) y consumo de APIs.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+
+          <!-- Unidad 4 -->
+          <article class="accordion-item">
+            <h3 class="accordion-header">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="unidad-4-panel"
+                id="unidad-4-btn"
+              >
+                <span class="accordion-title-group">
+                  <span class="unit-badge">Unidad 4</span>
+                  <span>Arquitectura Frontend, Despliegue y Calidad</span>
+                </span>
+                <span class="accordion-icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div
+              id="unidad-4-panel"
+              class="accordion-panel"
+              role="region"
+              aria-labelledby="unidad-4-btn"
+              hidden
+            >
+              <div class="accordion-body">
+                <ul class="topic-list">
+                  <li>Modularización de código y buenas prácticas de mantenibilidad.</li>
+                  <li>Control de versiones con Git y flujo de trabajo en GitHub.</li>
+                  <li>Optimización de rendimiento y publicación de sitios estáticos.</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. ZONA DE APUNTES (#apuntes)
+         =================================================================== -->
+    <section id="apuntes" class="section section-alt" aria-labelledby="apuntes-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Bitácora Técnica</span>
+          <h2 id="apuntes-title" class="section-title">Zona de Apuntes</h2>
+          <p class="section-lead">
+            Espacio preparado para documentar resúmenes de clase, fragmentos de código y diagramas.
+          </p>
+        </header>
+
+        <!-- Cuadrícula escalable: duplicar <article class="note-card"> para nuevos apuntes -->
+        <div class="notes-grid">
+          <article class="note-card">
+            <header class="note-header">
+              <div class="note-meta">
+                <span class="tag tag-primary">Unidad 1</span>
+                <time datetime="2026-04-15">15 Abr 2026</time>
+              </div>
+              <h3 class="note-title">Plantilla de Apunte: Variables CSS y Tema Oscuro</h3>
+            </header>
+
+            <p class="note-excerpt">
+              El uso de <strong>Custom Properties</strong> en <code>:root</code> permite centralizar
+              colores, espaciados y tipografías, facilitando el cambio dinámico de tema mediante un
+              atributo <code>data-theme</code> en el elemento raíz.
+            </p>
+
+            <!-- Bloque de código estilizado con botón de copia -->
+            <div class="code-block">
+              <div class="code-block-header">
+                <span class="code-lang">CSS</span>
+                <button type="button" class="copy-code-btn" aria-label="Copiar fragmento de código">
+                  Copiar
+                </button>
+              </div>
+              <pre><code>:root {
+  --bg-surface: #ffffff;
+  --text-primary: #0f172a;
+}
+
+[data-theme="dark"] {
+  --bg-surface: #0f172a;
+  --text-primary: #f8fafc;
+}</code></pre>
+            </div>
+
+            <!-- Contenedor reservado para diagramas explicativos -->
+            <figure class="diagram-slot">
+              <div class="diagram-placeholder">
+                <span>Espacio reservado para diagrama explicativo (SVG / Imagen)</span>
+              </div>
+              <figcaption>Figura 1.1: Flujo de herencia de variables CSS según el tema activo.</figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. TRABAJOS INDIVIDUALES (#trabajos)
+         =================================================================== -->
+    <section id="trabajos" class="section" aria-labelledby="trabajos-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Prácticas y Talleres</span>
+          <h2 id="trabajos-title" class="section-title">Trabajos Individuales</h2>
+          <p class="section-lead">
+            Galería de ejercicios prácticos, talleres y laboratorios desarrollados durante el ciclo.
+          </p>
+        </header>
+
+        <div class="cards-grid">
+          <!-- Tarjeta de Trabajo 1 -->
+          <article class="work-card">
+            <div class="work-card-body">
+              <div class="work-meta">
+                <span class="work-type">Práctica 01</span>
+                <time datetime="2026-04-20">20 Abr 2026</time>
+              </div>
+              <h3 class="work-title">Maquetación Semántica de Hoja de Vida</h3>
+              <p class="work-description">
+                Construcción de una página estructurada usando etiquetas semánticas HTML5 y
+                principios básicos de accesibilidad web.
+              </p>
+              <ul class="tech-tags" aria-label="Tecnologías utilizadas">
+                <li class="tech-tag">HTML5</li>
+                <li class="tech-tag">CSS3</li>
+              </ul>
+            </div>
+            <footer class="work-card-footer">
+              <a href="#" class="btn btn-outline btn-sm" aria-disabled="true">Ver Código</a>
+              <a href="#" class="btn btn-primary btn-sm" aria-disabled="true">Ver Demo</a>
+            </footer>
+          </article>
+
+          <!-- Tarjeta de Trabajo 2 -->
+          <article class="work-card">
+            <div class="work-card-body">
+              <div class="work-meta">
+                <span class="work-type">Taller 02</span>
+                <time datetime="2026-05-04">04 May 2026</time>
+              </div>
+              <h3 class="work-title">Dashboard Responsivo con CSS Grid</h3>
+              <p class="work-description">
+                Diseño de un panel administrativo adaptable a escritorio y móvil sin frameworks,
+                combinando Grid para la estructura general y Flexbox para componentes.
+              </p>
+              <ul class="tech-tags" aria-label="Tecnologías utilizadas">
+                <li class="tech-tag">HTML5</li>
+                <li class="tech-tag">CSS Grid</li>
+                <li class="tech-tag">Flexbox</li>
+              </ul>
+            </div>
+            <footer class="work-card-footer">
+              <a href="#" class="btn btn-outline btn-sm" aria-disabled="true">Ver Código</a>
+              <a href="#" class="btn btn-primary btn-sm" aria-disabled="true">Ver Demo</a>
+            </footer>
+          </article>
+
+          <!-- Tarjeta de Trabajo 3 -->
+          <article class="work-card">
+            <div class="work-card-body">
+              <div class="work-meta">
+                <span class="work-type">Práctica 03</span>
+                <time datetime="2026-05-18">18 May 2026</time>
+              </div>
+              <h3 class="work-title">Gestor de Tareas con LocalStorage</h3>
+              <p class="work-description">
+                Aplicación interactiva en JavaScript Vanilla ES6+ para crear, filtrar y persistir
+                tareas académicas en el navegador.
+              </p>
+              <ul class="tech-tags" aria-label="Tecnologías utilizadas">
+                <li class="tech-tag">HTML5</li>
+                <li class="tech-tag">CSS3</li>
+                <li class="tech-tag">JS ES6+</li>
+              </ul>
+            </div>
+            <footer class="work-card-footer">
+              <a href="#" class="btn btn-outline btn-sm" aria-disabled="true">Ver Código</a>
+              <a href="#" class="btn btn-primary btn-sm" aria-disabled="true">Ver Demo</a>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. CUESTIONARIO INTERACTIVO (#cuestionario)
+         =================================================================== -->
+    <section id="cuestionario" class="section section-alt" aria-labelledby="cuestionario-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Autoevaluación</span>
+          <h2 id="cuestionario-title" class="section-title">Cuestionario Interactivo</h2>
+          <p class="section-lead">
+            Módulo de repaso para reforzar los conocimientos clave de cada unidad.
+          </p>
+        </header>
+
+        <article class="feature-card">
+          <div class="feature-content">
+            <span class="status-pill">Próximamente</span>
+            <h3 class="feature-title">Banco de Preguntas de la Asignatura</h3>
+            <p class="feature-description">
+              Aquí se vinculará el cuestionario interactivo externo (formularios, simuladores o
+              aplicación web dedicada) para practicar antes de cada evaluación parcial.
+            </p>
+          </div>
+          <div class="feature-action">
+            <a
+              href="#"
+              class="btn btn-primary"
+              aria-disabled="true"
+              title="Enlace pendiente de configuración"
+            >
+              Abrir Cuestionario (Próximamente)
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. EVALUACIONES (#evaluaciones)
+         =================================================================== -->
+    <section id="evaluaciones" class="section" aria-labelledby="evaluaciones-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Seguimiento Académico</span>
+          <h2 id="evaluaciones-title" class="section-title">Evaluaciones</h2>
+          <p class="section-lead">
+            Registro de exámenes parciales, proyectos finales, evidencias y calificaciones.
+          </p>
+        </header>
+
+        <!-- Tarjetas de resumen rápido -->
+        <div class="summary-grid" aria-label="Resumen de calificaciones">
+          <div class="summary-card">
+            <span class="summary-label">Evaluaciones Registradas</span>
+            <strong class="summary-value">3</strong>
+          </div>
+          <div class="summary-card">
+            <span class="summary-label">Estado del Ciclo</span>
+            <strong class="summary-value">En curso</strong>
+          </div>
+          <div class="summary-card">
+            <span class="summary-label">Promedio Actual</span>
+            <strong class="summary-value">-- / 10</strong>
+          </div>
+        </div>
+
+        <!-- Tabla responsiva de evaluaciones -->
+        <div class="table-wrapper" role="region" aria-label="Tabla de evaluaciones" tabindex="0">
+          <table class="eval-table">
+            <thead>
+              <tr>
+                <th scope="col">Evaluación</th>
+                <th scope="col">Tipo</th>
+                <th scope="col">Fecha</th>
+                <th scope="col">Evidencia</th>
+                <th scope="col">Calificación</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Examen Primer Parcial</td>
+                <td>Teórico - Práctico</td>
+                <td>Por definir</td>
+                <td><span class="muted-text">Pendiente</span></td>
+                <td><span class="grade-badge grade-pending">-- / 10</span></td>
+              </tr>
+              <tr>
+                <td>Examen Segundo Parcial</td>
+                <td>Desarrollo Frontend</td>
+                <td>Por definir</td>
+                <td><span class="muted-text">Pendiente</span></td>
+                <td><span class="grade-badge grade-pending">-- / 10</span></td>
+              </tr>
+              <tr>
+                <td>Proyecto Integrador Final</td>
+                <td>Proyecto</td>
+                <td>Por definir</td>
+                <td><span class="muted-text">Pendiente</span></td>
+                <td><span class="grade-badge grade-pending">-- / 10</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. ZONA EXTENSIBLE (#recursos-extra)
+         =================================================================== -->
+    <section id="recursos-extra" class="section section-alt" aria-labelledby="recursos-title">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-eyebrow">Espacio Modular</span>
+          <h2 id="recursos-title" class="section-title">Recursos Adicionales</h2>
+          <p class="section-lead">
+            Zona extensible preparada para incorporar glosario técnico, bibliografía o proyectos grupales.
+          </p>
+        </header>
+
+        <div class="extensible-grid">
+          <article class="extensible-card">
+            <h3>Glosario Técnico</h3>
+            <p>
+              Espacio reservado para definiciones clave de HTML, CSS, JavaScript y arquitectura web.
+            </p>
+          </article>
+          <article class="extensible-card">
+            <h3>Bibliografía y Enlaces</h3>
+            <p>
+              Espacio reservado para referencias oficiales (MDN Web Docs, especificaciones W3C y libros).
+            </p>
+          </article>
+          <article class="extensible-card">
+            <h3>Proyectos Grupales</h3>
+            <p>
+              Espacio reservado para documentar colaboraciones, repositorios compartidos y entregables.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================
+       PIE DE PÁGINA
+       =================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>
+        &copy; <span id="current-year">2026</span> Portafolio Académico Web &middot;
+        Construido con HTML5, CSS3 y JavaScript Vanilla.
+      </p>
+      <a href="#portada" class="back-to-top">Volver arriba &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="js/app.js" defer></script>
+</body>
+</html>
