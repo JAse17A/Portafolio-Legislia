@@ -563,23 +563,54 @@
           </p>
         </header>
 
-        <article class="feature-card">
-          <div class="feature-content">
-            <span class="status-pill">Próximamente</span>
-            <h3 class="feature-title">Banco de Preguntas de Legislación Educativa</h3>
-            <p class="feature-description">
-              Aquí se vinculará el cuestionario interactivo de la asignatura (Constitución, LOEI, Reglamento General y Código de la Niñez y la Adolescencia) para practicar antes de cada evaluación parcial.
-            </p>
+        <article class="schedule-card quiz-viewer-card">
+          <div class="schedule-toolbar">
+            <div class="schedule-doc-info">
+              <span class="badge badge-gold">Documento Word Oficial</span>
+              <h3 class="schedule-doc-title">CUESTIONARIO.docx</h3>
+            </div>
+            <div class="schedule-actions">
+              <button
+                type="button"
+                id="quiz-study-toggle"
+                class="btn btn-outline btn-sm"
+                aria-pressed="false"
+              >
+                Modo Práctica (Ocultar respuestas)
+              </button>
+              <a
+                href="CUESTIONARIO.docx"
+                download="CUESTIONARIO.docx"
+                class="btn btn-primary btn-sm"
+              >
+                Descargar Word (.docx)
+              </a>
+            </div>
           </div>
-          <div class="feature-action">
-            <a
-              href="#"
-              class="btn btn-primary"
-              aria-disabled="true"
-              title="Enlace pendiente de configuración"
-            >
-              Abrir Cuestionario (Próximamente)
-            </a>
+
+          <div class="quiz-controls">
+            <div class="quiz-search-wrap">
+              <label for="quiz-search" class="sr-only">Buscar en el cuestionario</label>
+              <input
+                type="search"
+                id="quiz-search"
+                class="quiz-search-input"
+                placeholder="Buscar pregunta, artículo (ej. Art. 26) o palabra clave..."
+                autocomplete="off"
+              />
+            </div>
+            <span class="quiz-count" id="quiz-count" aria-live="polite">Cargando preguntas...</span>
+          </div>
+
+          <div
+            class="quiz-filters"
+            id="quiz-filters"
+            role="tablist"
+            aria-label="Filtrar cuestionario por unidad o tema"
+          ></div>
+
+          <div class="quiz-scroll-area" id="quiz-list" role="region" aria-label="Contenido interactivo del cuestionario">
+            <p class="muted-text">Cargando el banco de preguntas de CUESTIONARIO.docx...</p>
           </div>
         </article>
       </div>
@@ -704,6 +735,7 @@
     </div>
   </footer>
 
+  <script src="js/cuestionario-data.js" defer></script>
   <script src="js/app.js" defer></script>
 </body>
 </html>
